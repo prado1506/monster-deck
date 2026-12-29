@@ -1,6 +1,6 @@
 # Roadmap do Monster Deck
 
-## Pronto (0.3.10, 28/12/2026)
+## Pronto (0.3.11, 28/12/2026)
 - [x] Até 3 contas lado a lado
 - [x] Melhor hunt, Smart Hunt e objetivo Bestiário
 - [x] Melhores golpes para a hunt e para o chefe
@@ -8,6 +8,7 @@
 - [x] Compra, venda, resgates e melhores golpes automáticos
 - [x] Lab
 - [x] Atualização automática no Windows
+- [x] Configurações que acompanham o login no Windows: abra em outro PC e elas já vêm
 
 ## Em seguida
 - [ ] App para Android na Google Play
