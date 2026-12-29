@@ -1,12 +1,12 @@
 # Roadmap do Monster Deck
 
-## Pronto (0.3.12, 29/12/2026)
+## Pronto (0.3.13, 29/12/2026)
 - [x] Até 3 contas lado a lado
 - [x] Melhor hunt, Smart Hunt e objetivo Bestiário
 - [x] Melhores golpes para a hunt e para o chefe
 - [x] Boss mundial, dungeons, Battle Royale, Cerco e delivery automáticos
 - [x] Compra, venda, resgates e melhores golpes automáticos
-- [x] Selo das hordas automático e objetivo Hordas na caça inteligente
+- [x] Selo automático (hordas e Unova) e objetivo Hordas na caça inteligente
 - [x] Fila de bolas para o shiny
 - [x] Lab, com a Ascensão como última etapa
 - [x] Atualização automática no Windows
