@@ -1,7 +1,8 @@
 # Roadmap do Monster Deck
 
-## Pronto (0.3.16, 30/12/2026)
+## Pronto (0.3.17, 31/12/2026)
 - [x] Até 3 contas lado a lado
+- [x] Conta fora da tela pesa bem menos no computador
 - [x] Melhor hunt, Smart Hunt e objetivo Bestiário
 - [x] Melhores golpes para a hunt e para o chefe
 - [x] Boss mundial, dungeons, Battle Royale, Cerco e delivery automáticos
