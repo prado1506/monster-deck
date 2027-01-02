@@ -1,6 +1,6 @@
 # Roadmap do Monster Deck
 
-## Pronto (0.3.19, 02/01/2027)
+## Pronto (0.3.20, 02/01/2027)
 - [x] Até 3 contas lado a lado
 - [x] Conta fora da tela, ou deck minimizado, pesa bem menos no computador
 - [x] Modo econômico, descanso e silenciar para todas as contas
@@ -8,6 +8,7 @@
 - [x] Melhores golpes para a hunt e para o chefe
 - [x] Boss mundial, dungeons, Cerco e delivery automáticos
 - [x] Battle Royale: entra na fila e joga a partida sozinho
+- [x] Fecha sozinho os avisos do jogo que cobrem a tela
 - [x] Compra, venda, resgates e melhores golpes automáticos
 - [x] Selo automático (hordas e Unova) e objetivo Hordas na caça inteligente
 - [x] Pokémon perfeito na caça inteligente: do base ao Pokémon pronto
