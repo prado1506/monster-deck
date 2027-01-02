@@ -1,8 +1,8 @@
 # Roadmap do Monster Deck
 
-## Pronto (0.3.20, 02/01/2027)
+## Pronto (0.3.21, 02/01/2027)
 - [x] Até 3 contas lado a lado
-- [x] Conta fora da tela, ou deck minimizado, pesa bem menos no computador
+- [x] Conta fora da tela, ou deck minimizado, pesa bem menos no computador e rende igual
 - [x] Modo econômico, descanso e silenciar para todas as contas
 - [x] Melhor hunt, Smart Hunt e objetivo Bestiário
 - [x] Melhores golpes para a hunt e para o chefe
